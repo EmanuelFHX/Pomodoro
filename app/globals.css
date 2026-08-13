@@ -267,7 +267,7 @@ button {
   --progress: 0deg;
   position: relative;
   display: grid;
-  width: min(410px, 84vw);
+  width: min(410px, 100%);
   aspect-ratio: 1;
   margin-top: 26px;
   place-items: center;
@@ -837,7 +837,7 @@ footer strong {
   color: var(--tomato);
 }
 
-@media (max-width: 1120px) {
+@media (max-width: 900px) {
   .app-frame {
     grid-template-columns: 1fr;
   }
