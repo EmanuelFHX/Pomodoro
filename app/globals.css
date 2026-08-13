@@ -93,7 +93,7 @@ button {
   width: 100%;
   border: 0;
   background: transparent;
-  margin-bottom: 30px;
+  margin-bottom: 0;
   padding-inline: 10px;
   color: white;
   text-decoration: none;
