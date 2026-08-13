@@ -1,100 +1,361 @@
-# vinext-starter
+<div align="center">
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+# 🍅 Pomodoro
 
-## Prerequisites
+### Aplicativo de produtividade para organizar ciclos de foco e descanso
 
-- Node.js `>=22.13.0`
+Use sessões de foco, acompanhe estatísticas, defina metas e personalize seus ciclos em uma interface escura, moderna e responsiva.
 
-## Quick Start
+<br>
 
-```bash
+[![Demo](https://img.shields.io/badge/🌐_Acessar_Demo-Pomodoro-E11D48?style=for-the-badge)](https://pomodoro-eta-coral.vercel.app/)
+
+<br>
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js\&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss\&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?logo=vercel\&logoColor=white)
+
+</div>
+
+---
+
+## 📖 Sobre o projeto
+
+O **Pomodoro** é uma aplicação web de produtividade desenvolvida para organizar períodos de concentração e descanso utilizando a técnica Pomodoro.
+
+O aplicativo permite iniciar sessões de foco de **25 minutos**, alternar entre períodos de trabalho e descanso, acompanhar o ciclo atual e consultar informações sobre a produtividade ao longo do dia.
+
+Além do timer principal, a aplicação possui áreas dedicadas a **estatísticas, histórico de sessões, metas de produtividade e configurações personalizadas**.
+
+A interface foi desenvolvida com foco em uma experiência simples e elegante, utilizando um visual dark e layout responsivo para diferentes tamanhos de tela.
+
+---
+
+## 🌐 Demonstração
+
+A aplicação está disponível online:
+
+👉 **[Acessar Pomodoro](https://pomodoro-eta-coral.vercel.app/)**
+
+---
+
+## 📸 Screenshots
+
+### 🍅 Timer
+
+![Timer Pomodoro](./screenshots/pomodoro-20260813-092546/01-timer.png)
+
+---
+
+### 📊 Estatísticas
+
+![Estatísticas](./screenshots/pomodoro-20260813-092546/02-estatisticas.png)
+
+---
+
+### 🕘 Histórico
+
+![Histórico](./screenshots/pomodoro-20260813-092546/03-historico.png)
+
+---
+
+### 🎯 Metas
+
+![Metas](./screenshots/pomodoro-20260813-092546/04-metas.png)
+
+---
+
+### ⚙️ Configurações
+
+![Configurações](./screenshots/pomodoro-20260813-092546/05-configuracoes.png)
+
+---
+
+## ✨ Funcionalidades
+
+### 🍅 Timer Pomodoro
+
+O aplicativo possui os principais modos utilizados pela técnica Pomodoro:
+
+* Foco
+* Descanso
+
+O usuário pode iniciar, pausar e acompanhar o tempo restante diretamente pela tela principal.
+
+---
+
+### 🔄 Ciclos de foco e descanso
+
+Ao longo do uso, o aplicativo permite alternar entre períodos de concentração e descanso.
+
+O fluxo principal funciona como:
+
+```text id="pomodoro-cycle"
+Foco
+25:00
+   │
+   ▼
+Sessão concluída
+   │
+   ▼
+Descanso
+05:00
+   │
+   ▼
+Novo ciclo
+```
+
+---
+
+### ⚙️ Duração personalizada
+
+Os tempos utilizados nos ciclos podem ser configurados de acordo com a preferência do usuário.
+
+Isso permite adaptar a técnica Pomodoro para diferentes rotinas de estudo ou trabalho.
+
+---
+
+### 📊 Estatísticas
+
+O aplicativo registra informações relacionadas às sessões realizadas.
+
+A área de estatísticas permite acompanhar indicadores de produtividade como:
+
+* Sessões concluídas
+* Tempo focado
+* Progresso diário
+
+---
+
+### 🕘 Histórico de sessões
+
+As sessões recentes podem ser consultadas através de uma área dedicada ao histórico.
+
+Isso permite visualizar a atividade realizada ao longo do uso do aplicativo.
+
+---
+
+### 🎯 Metas de produtividade
+
+O Pomodoro possui uma tela dedicada a metas, permitindo acompanhar objetivos relacionados à produtividade.
+
+Esse recurso ajuda a transformar as sessões individuais em um acompanhamento mais amplo da rotina.
+
+---
+
+### ⌨️ Atalhos de teclado
+
+A aplicação possui atalhos para facilitar o controle do timer sem depender exclusivamente do mouse.
+
+---
+
+### 💾 Persistência local
+
+As configurações do aplicativo são mantidas no navegador.
+
+Isso permite preservar preferências como duração dos ciclos mesmo após atualizar ou fechar a aplicação.
+
+---
+
+### 📱 Interface responsiva
+
+O layout foi desenvolvido para funcionar em diferentes tamanhos de tela, incluindo:
+
+* Desktop
+* Tablets
+* Smartphones
+
+---
+
+## 🛠️ Tecnologias
+
+**Next.js, React, TypeScript, Tailwind CSS, LocalStorage, Vercel**
+
+### Front-end
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Persistência
+
+* LocalStorage
+
+### Deploy
+
+* Vercel
+
+---
+
+## 🧠 Como funciona
+
+```text id="pomodoro-flow"
+Usuário
+   │
+   ▼
+Configura o Pomodoro
+   │
+   ├── Tempo de foco
+   └── Tempo de descanso
+   │
+   ▼
+Inicia sessão
+   │
+   ▼
+Timer
+   │
+   ├── Iniciar
+   ├── Pausar
+   └── Concluir
+   │
+   ▼
+Sessão registrada
+   │
+   ├── Estatísticas
+   ├── Histórico
+   └── Metas
+   │
+   ▼
+Próximo ciclo
+```
+
+---
+
+## 📂 Estrutura do projeto
+
+```text id="pomodoro-structure"
+Pomodoro/
+│
+├── app/
+├── public/
+├── screenshots/
+│   └── pomodoro-20260813-092546/
+│       ├── 01-timer.png
+│       ├── 02-estatisticas.png
+│       ├── 03-historico.png
+│       ├── 04-metas.png
+│       └── 05-configuracoes.png
+│
+├── tests/
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── eslint.config.mjs
+├── postcss.config.mjs
+└── README.md
+```
+
+---
+
+## 🚀 Como executar localmente
+
+### 1. Clone o repositório
+
+```bash id="pomodoro-clone"
+git clone https://github.com/EmanuelFHX/Pomodoro.git
+```
+
+### 2. Entre na pasta
+
+```bash id="pomodoro-cd"
+cd Pomodoro
+```
+
+### 3. Instale as dependências
+
+```bash id="pomodoro-install"
 npm install
+```
+
+### 4. Inicie o servidor de desenvolvimento
+
+```bash id="pomodoro-dev"
 npm run dev
+```
+
+### 5. Acesse no navegador
+
+```text id="pomodoro-localhost"
+http://localhost:3000
+```
+
+---
+
+## 📦 Build
+
+Para gerar uma build de produção:
+
+```bash id="pomodoro-build"
 npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
+---
 
-## Included Shape
+## 🎯 Objetivo
 
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
+O objetivo do **Pomodoro** é oferecer uma ferramenta simples e agradável para organizar sessões de concentração e descanso.
 
-## Workspace Auth Headers
+A aplicação busca transformar o timer tradicional da técnica Pomodoro em uma experiência mais completa, incluindo acompanhamento de produtividade, histórico, metas e personalização dos ciclos.
 
-Signed-in visitors receive both `oai-authenticated-user-id` and `oai-authenticated-user-email`. Private Sites require every visitor to sign in; public Sites may also have anonymous visitors, for whom neither header is present.
+---
 
-The user ID is stable for the same user on the same Site and different across Sites. Email and name are intended for display or contact purposes.
+## 🎯 Objetivos técnicos
 
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
+O projeto também permite trabalhar conceitos como:
 
-Treat the full name as optional and fall back to email when it is absent:
+* Next.js
+* React
+* TypeScript
+* Componentização
+* Gerenciamento de estado
+* Timers em JavaScript
+* Manipulação de intervalos
+* Persistência local
+* Histórico de dados
+* Estatísticas de produtividade
+* Atalhos de teclado
+* Design responsivo
+* Tailwind CSS
 
-```tsx
-import { headers } from "next/headers";
+---
 
-export default async function Home() {
-  const requestHeaders = await headers();
-  const userId = requestHeaders.get("oai-authenticated-user-id");
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
+## 🚀 Possíveis melhorias
 
-  const displayName = fullName ?? email;
-  // ...
-}
-```
+* Descanso longo após múltiplos ciclos
+* Sons personalizados
+* Notificações do navegador
+* Temas adicionais
+* Tarefas vinculadas às sessões
+* Estatísticas semanais e mensais
+* Gráficos de produtividade
+* Sequência de dias focados
+* Sistema de conquistas
+* Exportação de histórico
+* Sincronização entre dispositivos
+* Autenticação de usuários
+* Transformação em PWA
 
-## Optional Dispatch-Owned ChatGPT Sign-In
+---
 
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
+## 📈 Status
 
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
+O **Pomodoro** está funcional e disponível online.
 
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
+O projeto pode continuar evoluindo com novos recursos voltados à produtividade e acompanhamento de sessões.
 
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
+---
 
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
+## 👨‍💻 Autor
 
-## Useful Commands
+**Emanuel Penna**
 
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
-- `npm run db:generate`: generate Drizzle migrations after schema changes
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Emanuel%20Penna-0A66C2?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/emanuel-penna)
 
-## Learn More
+[![GitHub](https://img.shields.io/badge/GitHub-EmanuelFHX-181717?logo=github\&logoColor=white)](https://github.com/EmanuelFHX)
 
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+[![Portfólio](https://img.shields.io/badge/Portfólio-Emanuel%20Penna-6C63FF?logo=vercel\&logoColor=white)](https://portfolio-emanuel-penna.vercel.app/)
